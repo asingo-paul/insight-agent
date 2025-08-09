@@ -7,6 +7,30 @@ It’s containerized, stored in **Amazon ECR**, and deployed to **AWS App Runner
 GitHub Actions handles CI/CD for automated deployments.
 
 ---
+
+**Design Decisions**
+
+I used AWS App Runner because it makes deploying and scaling container apps super easy without managing servers.
+
+For security, I rely on AWS IAM roles and keep secrets out of the code by using environment variables and AWS’s secret management tools. All data goes through secure HTTPS.
+
+The CI/CD pipeline runs on GitHub Actions — it builds the Docker image, pushes it to AWS ECR, and updates the App Runner service automatically whenever I push new code.
+
+**Setup & Deployment**
+
+1. Set up an AWS account and create an IAM user with permissions for ECR and App Runner.
+
+2. Clone the repo locally.
+
+3. Configure your AWS credentials and any app environment variables (keep secrets out of the repo).
+
+4. Run Terraform to create all necessary AWS resources.
+
+5. Either build and push the Docker image yourself or let GitHub Actions handle it.
+
+6. Once deployed, use the API endpoint from App Runner to interact with the service.
+
+7. There is an instruction below on how to check and test the API
 ## Features
 
 * Accepts JSON payload:
