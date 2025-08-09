@@ -1,0 +1,72 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.py.class
+.Python
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+.venv/
+
+# Environment variables
+*.env
+.env.*
+!env.example
+
+# Logs
+*.log
+*.out
+*.err
+
+# Byte-compiled
+*.pyc
+
+# macOS
+.DS_Store
+
+# VS Code
+.vscode/
+
+# PyCharm
+.idea/
+
+# Docker
+*.pid
+*.seed
+docker-compose.override.yml
+.dockerignore
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Terraform
+*.tfstate
+*.tfstate.*
+.terraform/
+.terraform.lock.hcl
+crash.log
+
+# AWS
+.aws-sam/
+.aws/
+*.pem
+*.key
+
+# Cache
+*.cache
+.cache/
+__pycache__/
+
+# Local test files
+test_*.json
+
+app/.__pycache__/
+.pytest_cache/
+.venv/
